@@ -1,7 +1,8 @@
 # Peter Fisher BSc MBCS
 **Contract Full Stack PHP Developer | 20+ Years Experience | Symfony Specialist | AI-Assisted Development**
 
-**Available January 2027** · [linkedin.com/in/peterrfisher](https://linkedin.com/in/peterrfisher) · [github.com/pfwd](https://github.com/pfwd) · [hello@websomatic.co.uk](mailto:hello@websomatic.co.uk)
+**Available January 2027** · Outside IR35 · Gloucester (Remote)\
+[linkedin.com/in/peterrfisher](https://linkedin.com/in/peterrfisher) · [github.com/pfwd](https://github.com/pfwd) · [hello@websomatic.co.uk](mailto:hello@websomatic.co.uk)
 
 Full-stack web developer and educator with over two decades of hands-on experience delivering scalable, secure, and maintainable web applications. I specialise in modernising legacy PHP systems and building clean, testable codebases using Symfony and Laravel, and I've recently helped a whole product team adopt AI-assisted workflows with Claude. I’m also the creator of the [HowToCodeWell](https://youtube.com/howtocodewell) YouTube channel and podcast.
 
