@@ -1,16 +1,17 @@
 # Peter Fisher BSc MBCS
-**Contract PHP Developer | 24+ Years Experience | Symfony Specialist | Legacy Systems Moderniser**
+**Contract Full Stack PHP Developer | 25+ Years Experience | Symfony Specialist | AI-Assisted Development**
 
-Full-stack web developer and educator with over two decades of hands-on experience delivering scalable, secure, and maintainable web applications. I specialise in modernising legacy PHP systems and building clean, testable codebases using Symfony and Laravel. I’m also the creator of the [HowToCodeWell](https://youtube.com/howtocodewell) YouTube channel and podcast.
+Full-stack web developer and educator with over two decades of hands-on experience delivering scalable, secure, and maintainable web applications. I specialise in modernising legacy PHP systems and building clean, testable codebases using Symfony and Laravel, and I've recently helped a whole product team adopt AI-assisted workflows with Claude. I’m also the creator of the [HowToCodeWell](https://youtube.com/howtocodewell) YouTube channel and podcast.
 
 ---
 
 ## 🔧 Core Skills
 
+- **AI:** Claude (custom skills, Jira & GitHub integration via MCP), Cursor, spec-driven development
 - **Frameworks:** Symfony (2–7), Laravel, Yii, Zend, Silex, Lumen, Concrete5, Magento, WordPress, Drupal
 - **API Development:** REST, GraphQL, SOAP, OpenAPI, API Platform, Swagger
 - **Databases & Queues:** MySQL, PostgreSQL, MongoDB, DynamoDB, CouchDB, SQLite, RabbitMQ, AWS SQS
-- **Testing & QA:** PHPUnit, Codeception, PHPStan, PHPCS, PHPMD, Cypress, Jest, TDD/BDD
+- **Testing & QA:** PHPUnit, Codeception, PHPStan, PHPCS, PHPMD, Cypress, Playwright, Jest, TDD/BDD
 - **Frontend:** JavaScript (React, Vue, Angular, jQuery), HTML5, Tailwind, Twig, Bootstrap, Sass, Gulp
 - **DevOps & Tools:** Docker, AWS, Kubernetes, Jenkins, GitHub Actions, Travis, Netlify, Linux
 - **Project/Team Tools:** Jira, Confluence, Miro, Figma, Mailgun, DataDog, Sentry
@@ -20,44 +21,44 @@ Full-stack web developer and educator with over two decades of hands-on experien
 
 ## 💼 Selected Contract Experience
 
+### **2026 – Full Stack AI Developer @ Flying Colours (Fade Systems)**
+- Built a multi-tenant fintech application with Symfony, API Platform and React.
+- Helped the team standardise on Claude with deep Jira and GitHub integration, building custom skills used by POs, developers and QA, plus skills for handling support tickets.
+
 ### **2025 – Laravel Developer @ Kato**
 - Built Stripe-powered subscription platform using Laravel 12, Inertia, and React.
 
-### **2024 – Fullstack Developer @ Duality Studio**
+### **2024 – Full Stack Developer @ Duality Studio**
 - Maintained and improved legacy Laravel 5 + React systems.
 
 ### **2024 – PHP Developer @ Extreme Reach**
 - Extended Symfony-based GraphQL API integrations.
 
 ### **2023–2024 – PHP Developer @ Space48**
-- Symfony, jQuery, Docker, Bulma.
-- Reduced technical debt and added features to a legacy platform.
+- Reduced technical debt and added features to a legacy platform (Symfony, jQuery, Docker, Bulma).
 
 ### **2022–2023 – PHP Developer @ BJSS / Specsavers**
 - Upgraded Symfony (3.4 → 5.4), PHP (7.4 → 8.2), Angular, Drupal modules.
 - Delivered sprint-based work in a cross-functional team (Jira, Miro, Confluence).
 
-### **2022 – Full Stack Dev @ Rawnet (Hornby Hobbies)**
+### **2022 – Full Stack Developer @ Rawnet (Hornby Hobbies)**
 - Migrated APIs and data from Magento to Symfony + Concrete5.
 - Built bulk data pipelines (REST/SOAP) and optimised API signatures.
 
-### **2021 – Frontend Dev @ Hargreaves Lansdown**
-- UI dev in Sass, Twig, Silex, Symfony, based on Figma designs.
+### **2021 – Frontend Developer @ Hargreaves Lansdown**
+- Built UI components in Sass, Twig, Silex and Symfony from Figma designs.
 
 ### **2020–2021 – PHP Developer @ Rawnet**
 - E-commerce development with Concrete5, Symfony, AWS, Docker.
 
 ### **2019–2020 – Contractor @ Torpedo Group & Planet Wide City**
-- Legacy upgrades: Silex, Doctrine, Laravel, React, Vue, Docker.
-- CMS and storefront migrations.
+- Legacy upgrades and CMS/storefront migrations: Silex, Doctrine, Laravel, React, Vue, Docker.
 
-### **2018–Present – Creator @ How To Code Well**
-- Built [howtocodewell.net](https://howtocodewell.net) with Laravel, Symfony, Tailwind, Docker, AWS, React.
+### **2018–2025 – Creator @ How To Code Well**
 - Produced tutorials and tech interviews on YouTube & podcast.
 
-### **2016–2019 – Architect & Dev @ E-Cancer Global Foundation**
-- Rebuilt entire platform (CMS, API, LMS) using Symfony, Laravel, AWS, Docker.
-- Delivered architecture and dev for content and education systems.
+### **2016–2019 – Architect & Developer @ E-Cancer Global Foundation**
+- Architected and rebuilt the entire platform (CMS, API, LMS) using Symfony, Laravel, AWS, Docker.
 
 ---
 
@@ -83,7 +84,7 @@ Built microsites and e-commerce systems. Gained foundational experience with PHP
   - “Using a Framework or Not” (PHP South West, South Wales)
   - “How to Put Your Docker Image on a Diet”
   - “Software Complexities”
-- **Code Mentor and teacher** [HowToCodeWell](https://howtocodewell.net) – Web development tutorials and courses.
+- **Code Mentor and teacher** [HowToCodeWell](https://youtube.com/howtocodewell) – Web development tutorials and courses.
 
 ---
 
@@ -102,18 +103,17 @@ Built microsites and e-commerce systems. Gained foundational experience with PHP
 
 ## 🥋 Personal & Other Skills
 
-- Karate green belt, silver medal in kata (regional)
+- Karate blue belt, silver medalist in kata (regional)
 - Assistant karate instructor for white belts
-- Board games, Warhammer, MTG
+- Level 2 Gym Instructor
+- Board games, Warhammer, Magic The Gathering
 - Springer spaniel owner – [@adventures_of_murphy_and_goose](https://www.instagram.com/adventures_of_murphy_and_goose/)
 
 ---
 
 ## 🔗 Contact
 
-- 🌍 Website: [peterfisher.me.uk](https://peterfisher.me.uk)  
-- 💼 LinkedIn: [linkedin.com/in/peterrfisher](https://linkedin.com/in/peterrfisher)  
-- 🐦 Twitter: [@pfwd](https://twitter.com/pfwd)  
-- 💻 GitHub: [github.com/pfwd](https://github.com/pfwd)  
-- ✉️ email: [hello@websomatic.co.uk](mailto:hello@websomatic.co.uk)
+- 💼 LinkedIn: [linkedin.com/in/peterrfisher](https://linkedin.com/in/peterrfisher)
+- 💻 GitHub: [github.com/pfwd](https://github.com/pfwd)
+- ✉️ Email: [hello@websomatic.co.uk](mailto:hello@websomatic.co.uk)
 
