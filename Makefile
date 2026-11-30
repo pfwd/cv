@@ -5,6 +5,7 @@ build-pdf:
 		--pdf-engine=lualatex \
 		-V 'mainfont=Latin Modern Roman' \
 		-V 'mainfontfallback=Noto Color Emoji:mode=harf' \
+		-V geometry:margin=2cm \
 		-V colorlinks=true \
 		-V linkcolor=blue  \
 		-o ./output/peter_fisher_cv.pdf

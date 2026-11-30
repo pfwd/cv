@@ -1,11 +1,13 @@
 # Peter Fisher BSc MBCS
-**Contract Full Stack PHP Developer | 25+ Years Experience | Symfony Specialist | AI-Assisted Development**
+**Contract Full Stack PHP Developer | 20+ Years Experience | Symfony Specialist | AI-Assisted Development**
+
+**Available January 2027** · [linkedin.com/in/peterrfisher](https://linkedin.com/in/peterrfisher) · [github.com/pfwd](https://github.com/pfwd) · [hello@websomatic.co.uk](mailto:hello@websomatic.co.uk)
 
 Full-stack web developer and educator with over two decades of hands-on experience delivering scalable, secure, and maintainable web applications. I specialise in modernising legacy PHP systems and building clean, testable codebases using Symfony and Laravel, and I've recently helped a whole product team adopt AI-assisted workflows with Claude. I’m also the creator of the [HowToCodeWell](https://youtube.com/howtocodewell) YouTube channel and podcast.
 
 ---
 
-## 🔧 Core Skills
+## Core Skills
 
 - **AI:** Claude (custom skills, Jira & GitHub integration via MCP), Cursor, spec-driven development
 - **Frameworks:** Symfony (2–7), Laravel, Yii, Zend, Silex, Lumen, Concrete5, Magento, WordPress, Drupal
@@ -19,9 +21,9 @@ Full-stack web developer and educator with over two decades of hands-on experien
 
 ---
 
-## 💼 Selected Contract Experience
+## Selected Contract Experience
 
-### **2026 – Full Stack AI Developer @ Flying Colours (Fade Systems)**
+### **2026 – Full Stack AI Developer @ Flying Colours / Fade Systems**
 - Built a multi-tenant fintech application with Symfony, API Platform and React.
 - Helped the team standardise on Claude with deep Jira and GitHub integration, building custom skills used by POs, developers and QA, plus skills for handling support tickets.
 
@@ -41,7 +43,7 @@ Full-stack web developer and educator with over two decades of hands-on experien
 - Upgraded Symfony (3.4 → 5.4), PHP (7.4 → 8.2), Angular, Drupal modules.
 - Delivered sprint-based work in a cross-functional team (Jira, Miro, Confluence).
 
-### **2022 – Full Stack Developer @ Rawnet (Hornby Hobbies)**
+### **2022 – Full Stack Developer @ Rawnet / Hornby Hobbies**
 - Migrated APIs and data from Magento to Symfony + Concrete5.
 - Built bulk data pipelines (REST/SOAP) and optimised API signatures.
 
@@ -62,20 +64,20 @@ Full-stack web developer and educator with over two decades of hands-on experien
 
 ---
 
-## 🕰️ Earlier Experience (2007–2016)
+## Earlier Experience (2007–2016)
 
-### 2012–2016 | Senior PHP Developer – Agrantec (Remote)
-Developed food traceability systems using Symfony 2, AWS, and DynamoDB. Built and maintained web and mobile features within a fully remote team. Developed and maintained the API and frontend for [sortedfood.com](https://sortedfood.com).
+### **2012–2016 – Senior PHP Developer @ Agrantec (Remote)**
+- Food traceability systems (Symfony 2, AWS, DynamoDB) and the API and frontend for [sortedfood.com](https://sortedfood.com).
 
-### 2010–2012 | Senior PHP Developer – Fasthosts
-Delivered features for internal control panel systems. Worked closely with QA and UI teams. Technologies included Zend Framework, Symfony, and jQuery.
+### **2010–2012 – Senior PHP Developer @ Fasthosts**
+- Control panel features using Zend Framework, Symfony and jQuery.
 
-### 2007–2010 | Junior Developer – Redder
-Built microsites and e-commerce systems. Gained foundational experience with PHP, JavaScript, and CMS development in a fast-paced agency setting.
+### **2007–2010 – Junior Developer @ Redder**
+- Microsites and e-commerce systems in PHP and JavaScript.
 
 ---
 
-## 🎤 Talks & Publications
+## Talks & Publications
 
 - **Courses:** _Docker in Motion_ (Manning), _Laravel Courses_ (Packt)
 - **Talks Given:**
@@ -88,7 +90,7 @@ Built microsites and e-commerce systems. Gained foundational experience with PHP
 
 ---
 
-## 📚 Education & Certification
+## Education & Certification
 
 | Year       | Course/Institution                                             | Status     |
 |------------|----------------------------------------------------------------|------------|
@@ -101,19 +103,9 @@ Built microsites and e-commerce systems. Gained foundational experience with PHP
 
 ---
 
-## 🥋 Personal & Other Skills
+## Personal & Other Skills
 
 - Karate blue belt, silver medalist in kata (regional)
 - Assistant karate instructor for white belts
 - Level 2 Gym Instructor
 - Board games, Warhammer, Magic The Gathering
-- Springer spaniel owner – [@adventures_of_murphy_and_goose](https://www.instagram.com/adventures_of_murphy_and_goose/)
-
----
-
-## 🔗 Contact
-
-- 💼 LinkedIn: [linkedin.com/in/peterrfisher](https://linkedin.com/in/peterrfisher)
-- 💻 GitHub: [github.com/pfwd](https://github.com/pfwd)
-- ✉️ Email: [hello@websomatic.co.uk](mailto:hello@websomatic.co.uk)
-
