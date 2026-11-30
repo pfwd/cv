@@ -28,7 +28,7 @@ Full-stack web developer and educator with over two decades of hands-on experien
 ### **2025 – Laravel Developer @ Kato**
 - Built Stripe-powered subscription platform using Laravel 12, Inertia, and React.
 
-### **2024 – Fullstack Developer @ Duality Studio**
+### **2024 – Full Stack Developer @ Duality Studio**
 - Maintained and improved legacy Laravel 5 + React systems.
 
 ### **2024 – PHP Developer @ Extreme Reach**
@@ -41,7 +41,7 @@ Full-stack web developer and educator with over two decades of hands-on experien
 - Upgraded Symfony (3.4 → 5.4), PHP (7.4 → 8.2), Angular, Drupal modules.
 - Delivered sprint-based work in a cross-functional team (Jira, Miro, Confluence).
 
-### **2022 – Full Stack Dev @ Rawnet (Hornby Hobbies)**
+### **2022 – Full Stack Developer @ Rawnet (Hornby Hobbies)**
 - Migrated APIs and data from Magento to Symfony + Concrete5.
 - Built bulk data pipelines (REST/SOAP) and optimised API signatures.
 
