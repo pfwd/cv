@@ -21,7 +21,7 @@ Full-stack web developer and educator with over two decades of hands-on experien
 
 ## 💼 Selected Contract Experience
 
-### **2026 – Full Stack Developer @ Flying Colours (Fade Systems)**
+### **2026 – Full Stack AI Developer @ Flying Colours (Fade Systems)**
 - Built a multi-tenant fintech application with Symfony, API Platform and React.
 - Helped the team standardise on Claude with deep Jira and GitHub integration, building custom skills used by POs, developers and QA, plus skills for handling support tickets.
 
