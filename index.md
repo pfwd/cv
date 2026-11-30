@@ -45,7 +45,7 @@ Full-stack web developer and educator with over two decades of hands-on experien
 - Migrated APIs and data from Magento to Symfony + Concrete5.
 - Built bulk data pipelines (REST/SOAP) and optimised API signatures.
 
-### **2021 – Frontend Dev @ Hargreaves Lansdown**
+### **2021 – Frontend Developer @ Hargreaves Lansdown**
 - UI dev in Sass, Twig, Silex, Symfony, based on Figma designs.
 
 ### **2020–2021 – PHP Developer @ Rawnet**
@@ -57,7 +57,7 @@ Full-stack web developer and educator with over two decades of hands-on experien
 ### **2018–2025 – Creator @ How To Code Well**
 - Produced tutorials and tech interviews on YouTube & podcast.
 
-### **2016–2019 – Architect & Dev @ E-Cancer Global Foundation**
+### **2016–2019 – Architect & Developer @ E-Cancer Global Foundation**
 - Architected and rebuilt the entire platform (CMS, API, LMS) using Symfony, Laravel, AWS, Docker.
 
 ---
