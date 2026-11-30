@@ -46,7 +46,7 @@ Full-stack web developer and educator with over two decades of hands-on experien
 - Built bulk data pipelines (REST/SOAP) and optimised API signatures.
 
 ### **2021 – Frontend Developer @ Hargreaves Lansdown**
-- UI dev in Sass, Twig, Silex, Symfony, based on Figma designs.
+- Built UI components in Sass, Twig, Silex and Symfony from Figma designs.
 
 ### **2020–2021 – PHP Developer @ Rawnet**
 - E-commerce development with Concrete5, Symfony, AWS, Docker.
