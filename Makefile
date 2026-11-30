@@ -2,7 +2,9 @@ clean:
 	rm -fv ./output/*
 build-pdf:
 	pandoc index.md \
-		--pdf-engine=xelatex \
+		--pdf-engine=lualatex \
+		-V 'mainfont=Latin Modern Roman' \
+		-V 'mainfontfallback=Noto Color Emoji:mode=harf' \
 		-V colorlinks=true \
 		-V linkcolor=blue  \
 		-o ./output/peter_fisher_cv.pdf
