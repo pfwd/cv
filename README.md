@@ -96,7 +96,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
   - 2018 – [_Docker in Motion_](https://www.manning.com/livevideo/docker-in-motion) (Manning)
 - **Talks Given:**
   - 2022 – [“Code with Confidence using PHP_CodeSniffer”](https://github.com/pfwd/talk-code-with-confidence-using-phpcs) (PHP London User Group)
-  - 2022 – [“Code with Confidence using PHPStan”](https://github.com/pfwd/talk-static-analysis-phpstan) (Symfony UG Aveiro, PHPBenelux)
+  - 2022 – [“Code with Confidence using PHPStan”](https://github.com/pfwd/talk-static-analysis-phpstan) (Symfony User Group Aveiro, PHPBenelux)
   - 2019 – [“Docker for WordPress Developers”](https://github.com/pfwd/talk-docker-for-wordpress-developers) (Cheltenham WordPress User Group)
   - 2018 – [“Software Complexities”](https://github.com/pfwd/talks/tree/master/software-complexities) (PHP South West)
   - 2018 – [“Using a Framework or Not”](https://github.com/pfwd/talks/tree/master/using-a-framework-or-not) (PHP South West, PHP South Wales)
