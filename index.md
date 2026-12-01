@@ -13,12 +13,12 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 - **Languages:** PHP (5–8.4), JavaScript/TypeScript, SQL, Python
 - **AI:** Claude Code (custom skills, agent-based PR review, Jira & GitHub integration via MCP), Cursor, spec-driven development
 - **Frameworks:** Symfony (2–8), Laravel, Yii, Zend, Silex, Lumen, Concrete5, Magento, WordPress, Drupal
-- **Architecture:** DDD, multi-tenant SaaS, OAuth2/JWT, Postgres row-level security, Stripe payments
+- **Architecture:** DDD, multi-tenant SaaS, OAuth2/JWT, Postgres row-level security, Stripe Connect, legacy migrations (strangler pattern)
 - **API Development:** REST, GraphQL, SOAP, OpenAPI, API Platform, Swagger
 - **Databases & Queues:** MySQL, PostgreSQL, MongoDB, DynamoDB, CouchDB, SQLite, RabbitMQ, AWS SQS
-- **Testing & QA:** PHPUnit, Codeception, PHPStan, PHPCS, PHPMD, Cypress, Playwright, Jest, TDD/BDD
+- **Testing & QA:** PHPUnit, Codeception, PHPStan, PHPCS, PHPMD, Rector, Cypress, Playwright, Jest, TDD/BDD
 - **Frontend & Mobile:** React, React Native/Expo, Vue, Angular, jQuery, HTML5, Tailwind, Twig, Bootstrap, Sass, Gulp
-- **DevOps & Tools:** Docker, AWS, Kubernetes, Jenkins, GitHub Actions, Travis, Netlify, Linux
+- **DevOps & Tools:** Docker, FrankenPHP, AWS, Kubernetes, Jenkins, GitHub Actions, Travis, Netlify, Linux, Make, Nix
 - **Project/Team Tools:** Jira, Confluence, Miro, Figma, Mailgun, DataDog, Sentry
 - **Soft Skills:** Strong communicator, mentor, confident in complex migrations
 
@@ -31,27 +31,26 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 - Helped the team standardise on Claude with deep Jira and GitHub integration, building custom skills used by POs, developers and QA, plus skills for handling support tickets.
 
 ### **2025 – Laravel Developer @ Kato**
-- Built Stripe-powered subscription platform using Laravel 12, Inertia and React.
+- Helped rebuild the SaaS subscription platform for Kato, the commercial property marketplace for leasing agents, using Laravel 12, Inertia and React with Stripe Connect multi-party accounts.
 
 ### **2024 – Full Stack Developer @ Duality Studio**
 - Maintained and improved legacy Laravel 5 + React systems.
 
 ### **2024 – PHP Developer @ Extreme Reach**
-- Extended Symfony-based GraphQL API integrations.
+- Extended Symfony-based GraphQL API integrations for a media and advertising platform.
 
 ### **2023–2024 – PHP Developer @ Space48**
 - Reduced technical debt and added features to a legacy platform (Symfony, jQuery, Docker, Bulma).
 
 ### **2022–2023 – PHP Developer @ BJSS / Specsavers**
-- Upgraded Symfony (3.4 → 5.4), PHP (7.4 → 8.2), Angular, Drupal modules.
-- Delivered sprint-based work in a cross-functional team (Jira, Miro, Confluence).
+- Upgraded Symfony (3.4 → 5.4) and PHP (7.4 → 8.2) with the team, rewriting custom Drupal modules and updating Angular to make the upgrade possible.
 
 ### **2022 – Full Stack Developer @ Rawnet / Hornby Hobbies**
-- Migrated APIs and data from Magento to Symfony + Concrete5.
-- Built bulk data pipelines (REST/SOAP) and optimised API signatures.
+- Part of the team that migrated all 11 Hornby Hobbies websites from Magento to Symfony and Concrete5.
+- Converted, cleaned and imported millions of records with Symfony console scripts and CSV imports, mapping Magento's schema to the new database, and built REST/SOAP data pipelines.
 
 ### **2021 – Frontend Developer @ Hargreaves Lansdown**
-- Built UI components in Sass, Twig, Silex and Symfony from Figma designs.
+- Improved the customer login experience with the team, building UI components from Figma designs in Sass, Twig, Silex and Symfony.
 
 ### **2020–2021 – PHP Developer @ Rawnet**
 - E-commerce development with Concrete5, Symfony, AWS, Docker.
@@ -60,7 +59,8 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 - Legacy upgrades and CMS/storefront migrations: Silex, Doctrine, Laravel, React, Vue, Docker.
 
 ### **2016–2019 – Architect & Developer @ E-Cancer Global Foundation**
-- Architected and rebuilt the entire platform (CMS, API, LMS) using Symfony, Laravel, AWS, Docker.
+- Recruited to turn around a development team the organisation had lost confidence in, and persuaded leadership to modernise step by step using the strangler pattern.
+- Migrated a hand-built PHP platform (video, author and e-learning systems) with no controllers or models to a modern Symfony application, rewriting its raw SQL along the way (AWS, Docker).
 
 ---
 
