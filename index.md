@@ -46,7 +46,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 - Upgraded Symfony (3.4 → 5.4) and PHP (7.4 → 8.2) with the team, rewriting custom Drupal modules and updating Angular to make the upgrade possible.
 
 ### **2022 – Full Stack Developer @ Rawnet / Hornby Hobbies**
-- Part of the team that migrated the Hornby Hobbies brand websites (Hornby, Scalextric, Airfix, Corgi, Humbrol and others) from Magento to Symfony and Concrete5.
+- Migrated the Hornby Hobbies brand websites (Hornby, Scalextric, Airfix, Corgi, Humbrol and others) from Magento to Symfony and Concrete5 with the team.
 - Converted, cleaned and imported millions of records with Symfony console scripts and CSV imports, mapping Magento's schema to the new database, and built REST/SOAP data pipelines.
 
 ### **2021 – Frontend Developer @ Hargreaves Lansdown**
@@ -67,7 +67,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 ## Personal Projects
 
 ### **2026–Present – Peter Fisher Coaching: Multi-Tenant SaaS for Personal Trainers**
-- Replacing a live WordPress site (custom plugins built on a framework-free DDD domain layer) with four Symfony 8 apps: an API Platform API, an OAuth2/JWT auth server, a web app and a back office, with tenant isolation enforced by Doctrine filters and PostgreSQL row-level security, as the platform stores client health data.
+- Replacing a live WordPress site with four Symfony 8 apps built around a DDD domain layer: an API Platform API, an OAuth2/JWT auth server, a web app and a back office. Client health data is isolated per tenant with Doctrine filters and PostgreSQL row-level security.
 - Built AI-first with Claude Code: a detailed project brief, coding rules and a shared domain glossary, plus custom skills for structured design interviews before any code is written, fresh-eyes PR reviews against each issue's acceptance criteria, and security reviews that caught an access-control flaw before release.
 
 ### **2025–Present – My Heart: Cardiac Medication Tracker**
@@ -95,11 +95,11 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
   - 2019 – [_Hands-On Microservices with Python_](https://www.packtpub.com/en-gb/product/hands-on-microservices-with-python-9781789132045) (Packt)
   - 2018 – [_Docker in Motion_](https://www.manning.com/livevideo/docker-in-motion) (Manning)
 - **Talks Given:**
-  - 2022 – [“Code with Confidence using PHP_CodeSniffer”](https://github.com/pfwd/talk-code-with-confidence-using-phpcs) (PHP London, Frankfurt)
+  - 2022 – [“Code with Confidence using PHP_CodeSniffer”](https://github.com/pfwd/talk-code-with-confidence-using-phpcs) (PHP London User Group)
   - 2022 – [“Code with Confidence using PHPStan”](https://github.com/pfwd/talk-static-analysis-phpstan) (Symfony UG Aveiro, PHPBenelux)
   - 2019 – [“Docker for WordPress Developers”](https://github.com/pfwd/talk-docker-for-wordpress-developers) (Cheltenham WordPress User Group)
   - 2018 – [“Software Complexities”](https://github.com/pfwd/talks/tree/master/software-complexities) (PHP South West)
-  - 2018 – [“Using a Framework or Not”](https://github.com/pfwd/talks/tree/master/using-a-framework-or-not) (PHP South West, South Wales)
+  - 2018 – [“Using a Framework or Not”](https://github.com/pfwd/talks/tree/master/using-a-framework-or-not) (PHP South West, PHP South Wales)
   - 2017 – [“How to Put Your Docker Image on a Diet”](https://github.com/pfwd/how-to-put-your-docker-image-on-a-diet) (PHP South West, PHP South Wales)
 - **2018–Present – Creator of [HowToCodeWell](https://youtube.com/howtocodewell):** web development tutorials, courses and tech interviews on YouTube and podcast.
 
