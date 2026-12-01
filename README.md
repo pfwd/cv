@@ -91,13 +91,15 @@ Full-stack web developer and educator with over two decades of hands-on experien
 
 ## Talks & Publications
 
-- **Courses:** _Docker in Motion_ (Manning), _Laravel Courses_ (Packt)
+- **Courses:** [_Docker in Motion_](https://github.com/pfwd/manning-docker-in-motion) (Manning), [_Hands-On Microservices with Python_](https://github.com/PacktPublishing/Hands-on-Microservices-with-Python) (Packt), Laravel courses (Packt)
 - **Talks Given:**
-  - 2022 – “Coding with Confidence using PHPCS” (PHP London, Frankfurt)
-  - 2022 – “Coding with Confidence using PHPStan” (Symfony UG Aveiro, PHPBenelux)
-  - 2018 – “Software Complexities” (PHP South West)
-  - 2018 – “Using a Framework or Not” (PHP South West, South Wales)
-  - 2017 – “How to Put Your Docker Image on a Diet” (PHP South West)
+  - 2023 – [“Make Your PHPUnit Tests Smarter”](https://github.com/pfwd/talk-make-your-phpunit-tests-smarter)
+  - 2022 – [“Coding with Confidence using PHPCS”](https://github.com/pfwd/talk-code-with-confidence-using-phpcs) (PHP London, Frankfurt)
+  - 2022 – [“Coding with Confidence using PHPStan”](https://github.com/pfwd/talk-static-analysis-phpstan) (Symfony UG Aveiro, PHPBenelux)
+  - 2019 – [“Docker for WordPress Developers”](https://github.com/pfwd/talk-docker-for-wordpress-developers)
+  - 2018 – [“Software Complexities”](https://github.com/pfwd/talks/tree/master/software-complexities) (PHP South West)
+  - 2018 – [“Using a Framework or Not”](https://github.com/pfwd/talks/tree/master/using-a-framework-or-not) (PHP South West, South Wales)
+  - 2017 – [“How to Put Your Docker Image on a Diet”](https://github.com/pfwd/how-to-put-your-docker-image-on-a-diet) (PHP South West, PHP South Wales)
 - **2018–2025 – Creator of [HowToCodeWell](https://youtube.com/howtocodewell):** web development tutorials, courses and tech interviews on YouTube and podcast.
 
 ---
