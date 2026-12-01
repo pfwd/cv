@@ -25,7 +25,17 @@ Build a `.docx` version of the CV
 make build-docx
 ```
 
-Build all the formats. (Cleans the output directory first)
+Copy `index.md` to `README.md` (they must stay identical)
+```bash
+make sync
+```
+
+Build all the formats. (Syncs `README.md` and cleans the output directory first)
 ```bash
 make build
+```
+
+Build another source file, e.g. a tailored CV
+```bash
+make build-pdf build-docx SRC=output/tailored/acme.md NAME=tailored/acme
 ```

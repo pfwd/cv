@@ -20,8 +20,8 @@ pandoc
 noto-fonts-color-emoji
 ```
 
-Or build without installing anything globally:
+Or build without installing anything globally, using the repo's `shell.nix`:
 
 ```bash
-nix-shell -p pandoc noto-fonts-color-emoji '(texliveSmall.withPackages (ps: [ ps.lualatex-math ]))' --run 'make build'
+nix-shell --run 'make build'
 ```

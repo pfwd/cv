@@ -1,25 +1,40 @@
+# SRC and NAME can be overridden to build another source file, e.g. a tailored CV:
+#   make build-pdf SRC=output/tailored/acme.md NAME=tailored/acme
+SRC ?= index.md
+NAME ?= peter_fisher_cv
+
+# Removes built files only; leaves output/tailored/ and .gitkeep alone
 clean:
-	rm -fv ./output/*
+	find ./output -maxdepth 1 -type f ! -name .gitkeep -print -delete
+
+# README.md is an exact copy of index.md (GitHub shows README, GitHub Pages serves index.md)
+sync:
+	cp index.md README.md
+
 build-pdf:
-	pandoc index.md \
+	pandoc $(SRC) \
 		--pdf-engine=lualatex \
+		-M 'title-meta=Peter Fisher – CV' \
+		-M 'author-meta=Peter Fisher' \
 		-V 'mainfont=Latin Modern Roman' \
 		-V 'mainfontfallback=Noto Color Emoji:mode=harf' \
 		-V geometry:margin=2cm \
 		-V colorlinks=true \
 		-V linkcolor=blue  \
-		-o ./output/peter_fisher_cv.pdf
+		-o ./output/$(NAME).pdf
 
 build-docx:
-	pandoc index.md \
-		-o ./output/peter_fisher_cv.docx
+	pandoc $(SRC) \
+		-o ./output/$(NAME).docx
 
 build-txt:
-	pandoc index.md \
-		-o ./output/peter_fisher_cv.txt
+	pandoc $(SRC) \
+		-o ./output/$(NAME).txt
 
 build-html:
-	pandoc index.md \
-		-o ./output/peter_fisher_cv.html
+	pandoc $(SRC) \
+		-o ./output/$(NAME).html
 
-build: clean build-pdf build-docx build-txt build-html
+build: sync clean build-pdf build-docx build-txt build-html
+
+.PHONY: clean sync build-pdf build-docx build-txt build-html build
