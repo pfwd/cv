@@ -20,6 +20,8 @@ build-pdf:
 		-V 'mainfontfallback=Noto Color Emoji:mode=harf' \
 		-V geometry:margin=2cm \
 		-V 'header-includes=\AtBeginDocument{\raggedright}' \
+		-V 'header-includes=\makeatletter\@itempenalty=10000 \@beginparpenalty=10000 \makeatother\interlinepenalty=10000' \
+		-V 'header-includes=\makeatletter\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}{-2ex\@plus -.5ex \@minus -.2ex}{.5ex \@plus .2ex}{\normalfont\normalsize\bfseries}}\makeatother' \
 		-V colorlinks=true \
 		-V linkcolor=blue  \
 		-o ./output/$(NAME).pdf
