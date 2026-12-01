@@ -95,7 +95,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
   - 2019 – [_Hands-On Microservices with Python_](https://www.packtpub.com/en-gb/product/hands-on-microservices-with-python-9781789132045) (Packt)
   - 2018 – [_Docker in Motion_](https://www.manning.com/livevideo/docker-in-motion) (Manning)
 - **Talks Given:**
-  - 2022 – [“Code with Confidence using PHP_CodeSniffer”](https://github.com/pfwd/talk-code-with-confidence-using-phpcs)
+  - 2022 – [“Code with Confidence using PHP_CodeSniffer”](https://github.com/pfwd/talk-code-with-confidence-using-phpcs) (PHP London)
   - 2022 – [“Code with Confidence using PHPStan”](https://github.com/pfwd/talk-static-analysis-phpstan) (Symfony UG Aveiro, PHPBenelux)
   - 2019 – [“Docker for WordPress Developers”](https://github.com/pfwd/talk-docker-for-wordpress-developers) (Cheltenham WordPress User Group)
   - 2018 – [“Software Complexities”](https://github.com/pfwd/talks/tree/master/software-complexities) (PHP South West)
