@@ -17,7 +17,7 @@ nix-shell --run 'make build'
 
 `shell.nix` provides pandoc, TeX Live (LuaLaTeX), the Noto Color Emoji font, poppler-utils and curl. The PDF uses LuaLaTeX because XeLaTeX cannot render colour emoji. A clean build prints no `Missing character` warnings.
 
-Fonts: the PDF is set in **Liberation Sans** (metric-compatible with Arial), left-aligned rather than justified. The DOCX uses `reference.docx`, pandoc's default Word template with its theme fonts changed to **Arial**.
+Fonts: the PDF is set in **Liberation Sans** (metric-compatible with Arial), left-aligned rather than justified. The Makefile stops LaTeX splitting a role or project across pages and keeps role headings tight to their bullets; if a change pushes the PDF to 4 pages, trim content rather than loosening that rule. The DOCX uses `reference.docx`, pandoc's default Word template with its theme fonts changed to **Arial**.
 
 ## House style
 
