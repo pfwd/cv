@@ -16,15 +16,18 @@ build-pdf:
 		--pdf-engine=lualatex \
 		-M 'title-meta=Peter Fisher – CV' \
 		-M 'author-meta=Peter Fisher' \
-		-V 'mainfont=Latin Modern Roman' \
+		-V 'mainfont=Liberation Sans' \
 		-V 'mainfontfallback=Noto Color Emoji:mode=harf' \
 		-V geometry:margin=2cm \
+		-V 'header-includes=\AtBeginDocument{\raggedright}' \
 		-V colorlinks=true \
 		-V linkcolor=blue  \
 		-o ./output/$(NAME).pdf
 
+# reference.docx is pandoc's default Word template with the theme fonts set to Arial
 build-docx:
 	pandoc $(SRC) \
+		--reference-doc=reference.docx \
 		-o ./output/$(NAME).docx
 
 build-txt:

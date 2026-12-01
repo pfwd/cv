@@ -17,6 +17,8 @@ nix-shell --run 'make build'
 
 `shell.nix` provides pandoc, TeX Live (LuaLaTeX), the Noto Color Emoji font, poppler-utils and curl. The PDF uses LuaLaTeX because XeLaTeX cannot render colour emoji. A clean build prints no `Missing character` warnings.
 
+Fonts: the PDF is set in **Liberation Sans** (metric-compatible with Arial), left-aligned rather than justified. The DOCX uses `reference.docx`, pandoc's default Word template with its theme fonts changed to **Arial**.
+
 ## House style
 
 - **No emoji** anywhere in the CV.
