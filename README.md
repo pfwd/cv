@@ -4,21 +4,22 @@
 **Available January 2027** · Outside IR35 · Gloucester (Remote)\
 [linkedin.com/in/peterrfisher](https://linkedin.com/in/peterrfisher) · [github.com/pfwd](https://github.com/pfwd) · [hello@websomatic.co.uk](mailto:hello@websomatic.co.uk)
 
-Full-stack web developer and educator with over two decades of hands-on experience delivering scalable, secure, and maintainable web applications. I specialise in modernising legacy PHP systems and building clean, testable codebases using Symfony and Laravel. Recently I've helped a whole product team adopt AI-assisted workflows with Claude, and I build my own SaaS products AI-first, with custom Claude Code skills for design, code review and security. I’m also the creator of the [HowToCodeWell](https://youtube.com/howtocodewell) YouTube channel and podcast.
+Full-stack web developer and educator with over two decades of hands-on experience delivering scalable, secure and maintainable web applications. I specialise in modernising legacy PHP systems and building clean, testable codebases using Symfony and Laravel. Recently I've helped a whole product team adopt AI-assisted workflows with Claude, and I build my own SaaS products AI-first, with custom Claude Code skills for design, code review and security. I’m also the creator of the [HowToCodeWell](https://youtube.com/howtocodewell) YouTube channel and podcast.
 
 ---
 
 ## Core Skills
 
-- **AI:** Claude (custom skills, Jira & GitHub integration via MCP), Cursor, spec-driven development
-- **Frameworks:** Symfony (2–7), Laravel, Yii, Zend, Silex, Lumen, Concrete5, Magento, WordPress, Drupal
+- **AI:** Claude Code (custom skills, agent-based PR review, Jira & GitHub integration via MCP), Cursor, spec-driven development
+- **Frameworks:** Symfony (2–8), Laravel, Yii, Zend, Silex, Lumen, Concrete5, Magento, WordPress, Drupal
+- **Architecture:** DDD, multi-tenant SaaS, OAuth2/JWT, Postgres row-level security, Stripe payments
 - **API Development:** REST, GraphQL, SOAP, OpenAPI, API Platform, Swagger
 - **Databases & Queues:** MySQL, PostgreSQL, MongoDB, DynamoDB, CouchDB, SQLite, RabbitMQ, AWS SQS
 - **Testing & QA:** PHPUnit, Codeception, PHPStan, PHPCS, PHPMD, Cypress, Playwright, Jest, TDD/BDD
-- **Frontend:** JavaScript (React, Vue, Angular, jQuery), HTML5, Tailwind, Twig, Bootstrap, Sass, Gulp
+- **Frontend & Mobile:** JavaScript/TypeScript (React, React Native/Expo, Vue, Angular, jQuery), HTML5, Tailwind, Twig, Bootstrap, Sass, Gulp
 - **DevOps & Tools:** Docker, AWS, Kubernetes, Jenkins, GitHub Actions, Travis, Netlify, Linux
 - **Project/Team Tools:** Jira, Confluence, Miro, Figma, Mailgun, DataDog, Sentry
-- **Soft Skills:** Strong communicator, mentor, YouTuber, clean coder, confident in complex migrations
+- **Soft Skills:** Strong communicator, mentor, confident in complex migrations
 
 ---
 
@@ -29,7 +30,7 @@ Full-stack web developer and educator with over two decades of hands-on experien
 - Helped the team standardise on Claude with deep Jira and GitHub integration, building custom skills used by POs, developers and QA, plus skills for handling support tickets.
 
 ### **2025 – Laravel Developer @ Kato**
-- Built Stripe-powered subscription platform using Laravel 12, Inertia, and React.
+- Built Stripe-powered subscription platform using Laravel 12, Inertia and React.
 
 ### **2024 – Full Stack Developer @ Duality Studio**
 - Maintained and improved legacy Laravel 5 + React systems.
@@ -57,9 +58,6 @@ Full-stack web developer and educator with over two decades of hands-on experien
 ### **2019–2020 – Contractor @ Torpedo Group & Planet Wide City**
 - Legacy upgrades and CMS/storefront migrations: Silex, Doctrine, Laravel, React, Vue, Docker.
 
-### **2018–2025 – Creator @ How To Code Well**
-- Produced tutorials and tech interviews on YouTube & podcast.
-
 ### **2016–2019 – Architect & Developer @ E-Cancer Global Foundation**
 - Architected and rebuilt the entire platform (CMS, API, LMS) using Symfony, Laravel, AWS, Docker.
 
@@ -68,7 +66,8 @@ Full-stack web developer and educator with over two decades of hands-on experien
 ## Personal Projects
 
 ### **2026 – Peter Fisher Coaching: Multi-Tenant SaaS for Personal Trainers**
-- Replacing a live WordPress site (custom plugins built on a framework-free DDD domain layer) with four Symfony 8 apps: an API Platform API, an OAuth2/JWT auth server, a web app and a back office, with tenant isolation through Doctrine filters and Postgres row-level security.
+- Replacing a live WordPress site (custom plugins built on a framework-free DDD domain layer) with four Symfony 8 apps: an API Platform API, an OAuth2/JWT auth server, a web app and a back office.
+- Tenant isolation through Doctrine filters backed by Postgres row-level security, as the platform stores client health data.
 - Built AI-first with Claude Code: a detailed project brief, coding rules and a shared domain glossary, plus custom skills for structured design interviews before any code is written, fresh-eyes PR reviews against each issue's acceptance criteria, and security reviews that caught an access-control flaw before release.
 
 ### **2025–2026 – My Heart: Cardiac Medication Tracker**
@@ -94,25 +93,23 @@ Full-stack web developer and educator with over two decades of hands-on experien
 
 - **Courses:** _Docker in Motion_ (Manning), _Laravel Courses_ (Packt)
 - **Talks Given:**
-  - “Coding with Confidence using PHPCS” (PHP London, Frankfurt)
-  - “Coding with Confidence using PHPStan” (Symfony UG Aveiro, PHPBenelux)
-  - “Using a Framework or Not” (PHP South West, South Wales)
-  - “How to Put Your Docker Image on a Diet”
-  - “Software Complexities”
-- **Code Mentor and teacher** [HowToCodeWell](https://youtube.com/howtocodewell) – Web development tutorials and courses.
+  - 2022 – “Coding with Confidence using PHPCS” (PHP London, Frankfurt)
+  - 2022 – “Coding with Confidence using PHPStan” (Symfony UG Aveiro, PHPBenelux)
+  - 2018 – “Software Complexities” (PHP South West)
+  - 2018 – “Using a Framework or Not” (PHP South West, South Wales)
+  - 2017 – “How to Put Your Docker Image on a Diet” (PHP South West)
+- **2018–2025 – Creator of [HowToCodeWell](https://youtube.com/howtocodewell):** web development tutorials, courses and tech interviews on YouTube and podcast.
 
 ---
 
 ## Education & Certification
 
-| Year       | Course/Institution                                             | Status     |
-|------------|----------------------------------------------------------------|------------|
-| 2011       | CEH (Certified Ethical Hacker)                                 | Trained    |
-| 2010       | 7Safe Ethical Hacking                                          | Passed     |
-| 2009       | Well House – OOP PHP, MySQL                                    | Passed     |
-| 2005–2007  | BSc Ecommerce & Multimedia – Univ. of Gloucestershire          | Graduated  |
-| 2002–2004  | HND Business IT – Bath Spa University                          | Graduated  |
-| 2000–2002  | HNC ICT – Chippenham College                                   | Graduated  |
+- **2005–2007** – BSc Ecommerce & Multimedia, University of Gloucestershire
+- **2002–2004** – HND Business IT, Bath Spa University
+- **2000–2002** – HNC ICT, Chippenham College
+- **2011** – Certified Ethical Hacker (CEH) training course
+- **2010** – 7Safe Ethical Hacking (passed)
+- **2009** – Well House: OOP PHP and MySQL (passed)
 
 ---
 
