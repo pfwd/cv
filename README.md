@@ -56,7 +56,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 - Built e-commerce features with Concrete5, Symfony, AWS and Docker.
 
 ### **2019–2020 – PHP Developer @ Torpedo Group & Planet Wide City**
-- Upgraded legacy applications and migrated CMS and storefront platforms using Silex, Doctrine, Laravel, React, Vue and Docker.
+- Upgraded legacy applications and migrated CMS and storefront platforms using Silex, Doctrine, Laravel, WordPress, React, Vue and Docker.
 
 ### **2016–2019 – Architect & Developer @ E-Cancer Global Foundation**
 - Recruited to turn around a development team the organisation had lost confidence in, and persuaded leadership to modernise step by step using the strangler pattern.
