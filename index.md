@@ -4,7 +4,7 @@
 **Available January 2027** · Outside IR35 · Gloucester (Remote)\
 [linkedin.com/in/peterrfisher](https://linkedin.com/in/peterrfisher) · [github.com/pfwd](https://github.com/pfwd) · [hello@websomatic.co.uk](mailto:hello@websomatic.co.uk)
 
-Full-stack web developer and educator with over two decades of hands-on experience delivering scalable, secure and maintainable web applications. I specialise in modernising legacy PHP systems and building clean, testable codebases using Symfony and Laravel. Recently I've helped a whole product team adopt AI-assisted workflows with Claude, and I build my own SaaS products AI-first, with custom Claude Code skills for design, code review and security. I also created and ran the [HowToCodeWell](https://youtube.com/howtocodewell) YouTube channel and podcast (2018–2026).
+Full-stack web developer and educator with over two decades of hands-on experience delivering scalable, secure and maintainable web applications. I specialise in modernising legacy PHP systems and building clean, testable codebases using Symfony and Laravel. Recently I've helped a whole product team adopt AI-assisted workflows with Claude, and I build my own SaaS products AI-first, with custom Claude Code skills for design, code review and security. I’m also the creator of the [HowToCodeWell](https://youtube.com/howtocodewell) YouTube channel and podcast.
 
 ---
 
@@ -100,7 +100,7 @@ Full-stack web developer and educator with over two decades of hands-on experien
   - 2018 – [“Software Complexities”](https://github.com/pfwd/talks/tree/master/software-complexities) (PHP South West)
   - 2018 – [“Using a Framework or Not”](https://github.com/pfwd/talks/tree/master/using-a-framework-or-not) (PHP South West, South Wales)
   - 2017 – [“How to Put Your Docker Image on a Diet”](https://github.com/pfwd/how-to-put-your-docker-image-on-a-diet) (PHP South West, PHP South Wales)
-- **2018–2026 – Creator of [HowToCodeWell](https://youtube.com/howtocodewell):** web development tutorials, courses and tech interviews on YouTube and podcast.
+- **2018–Present – Creator of [HowToCodeWell](https://youtube.com/howtocodewell):** web development tutorials, courses and tech interviews on YouTube and podcast.
 
 ---
 
