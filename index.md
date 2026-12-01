@@ -46,7 +46,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 - Upgraded Symfony (3.4 → 5.4) and PHP (7.4 → 8.2) with the team, rewriting custom Drupal modules and updating Angular to make the upgrade possible.
 
 ### **2022 – Full Stack Developer @ Rawnet / Hornby Hobbies**
-- Part of the team that migrated all 11 Hornby Hobbies websites from Magento to Symfony and Concrete5.
+- Part of the team that migrated the Hornby Hobbies brand websites (Hornby, Scalextric, Airfix, Corgi, Humbrol and others) from Magento to Symfony and Concrete5.
 - Converted, cleaned and imported millions of records with Symfony console scripts and CSV imports, mapping Magento's schema to the new database, and built REST/SOAP data pipelines.
 
 ### **2021 – Frontend Developer @ Hargreaves Lansdown**
