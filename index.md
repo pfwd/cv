@@ -1,4 +1,4 @@
-# Peter Fisher BSc MBCS
+# Peter Fisher BSc
 **Contract Full Stack PHP Developer | 20+ Years | Symfony Specialist | AI-Assisted Development**
 
 **Available January 2027** · Outside IR35 · Gloucester (Remote)\
@@ -28,7 +28,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 
 ### **2026 – Full Stack AI Developer @ Flying Colours / Fade Systems**
 - Helped build a multi-tenant fintech application with Symfony, API Platform and React.
-- Helped the team standardise on Claude with deep Jira and GitHub integration, building custom skills used by POs, developers and QA, plus skills for handling support tickets.
+- Helped the team standardise on Claude with deep Jira and GitHub integration, building custom skills used by product owners, developers and QA, plus skills for handling support tickets.
 
 ### **2025 – Laravel Developer @ Kato**
 - Helped rebuild the SaaS subscription platform for Kato, the commercial property marketplace for leasing agents, using Laravel 12, Inertia and React with Stripe Connect multi-party accounts.
@@ -67,12 +67,11 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 ## Personal Projects
 
 ### **2026–Present – Peter Fisher Coaching: Multi-Tenant SaaS for Personal Trainers**
-- Replacing a live WordPress site (custom plugins built on a framework-free DDD domain layer) with four Symfony 8 apps: an API Platform API, an OAuth2/JWT auth server, a web app and a back office.
-- Tenant isolation through Doctrine filters backed by PostgreSQL row-level security, as the platform stores client health data.
+- Replacing a live WordPress site (custom plugins built on a framework-free DDD domain layer) with four Symfony 8 apps: an API Platform API, an OAuth2/JWT auth server, a web app and a back office, with tenant isolation enforced by Doctrine filters and PostgreSQL row-level security, as the platform stores client health data.
 - Built AI-first with Claude Code: a detailed project brief, coding rules and a shared domain glossary, plus custom skills for structured design interviews before any code is written, fresh-eyes PR reviews against each issue's acceptance criteria, and security reviews that caught an access-control flaw before release.
 
 ### **2025–Present – My Heart: Cardiac Medication Tracker**
-- Expo/React Native/TypeScript app for iOS and Android with an on-device SQLite catalogue of about 100 cardiovascular medicines, Jest tests and GitHub Actions CI. A Symfony API and auth server are in progress.
+- Building an Expo/React Native/TypeScript app for iOS and Android with an on-device SQLite catalogue of about 100 cardiovascular medicines, Jest tests and GitHub Actions CI. A Symfony API and auth server are in progress.
 - Developed with Claude Code under shared rules across the platform's repos: a structured design interview before each feature, sprint planning on one cross-repo GitHub project board, and every PR merge kept for my review.
 
 ---
@@ -80,22 +79,24 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 ## Earlier Experience (2007–2016)
 
 ### **2012–2016 – Senior PHP Developer @ Agrantec (Remote)**
-- Food traceability systems (Symfony 2, AWS, DynamoDB) and the API and frontend for [sortedfood.com](https://sortedfood.com).
+- Built food traceability systems (Symfony 2, AWS, DynamoDB) and the API and frontend for [sortedfood.com](https://sortedfood.com).
 
 ### **2010–2012 – Senior PHP Developer @ Fasthosts**
-- Control panel features using Zend Framework, Symfony and jQuery.
+- Built control panel features using Zend Framework, Symfony and jQuery.
 
 ### **2007–2010 – Junior Developer @ Redder**
-- Microsites and e-commerce systems in PHP and JavaScript.
+- Built microsites and e-commerce systems in PHP and JavaScript.
 
 ---
 
 ## Talks & Publications
 
-- **Courses:** [_Docker in Motion_](https://www.manning.com/livevideo/docker-in-motion) (Manning), [_Hands-On Microservices with Python_](https://www.packtpub.com/en-gb/product/hands-on-microservices-with-python-9781789132045) (Packt)
+- **Courses:**
+  - 2019 – [_Hands-On Microservices with Python_](https://www.packtpub.com/en-gb/product/hands-on-microservices-with-python-9781789132045) (Packt)
+  - 2018 – [_Docker in Motion_](https://www.manning.com/livevideo/docker-in-motion) (Manning)
 - **Talks Given:**
-  - 2022 – [“Coding with Confidence using PHPCS”](https://github.com/pfwd/talk-code-with-confidence-using-phpcs) (PHP London, Frankfurt)
-  - 2022 – [“Coding with Confidence using PHPStan”](https://github.com/pfwd/talk-static-analysis-phpstan) (Symfony UG Aveiro, PHPBenelux)
+  - 2022 – [“Code with Confidence using PHP_CodeSniffer”](https://github.com/pfwd/talk-code-with-confidence-using-phpcs) (PHP London, Frankfurt)
+  - 2022 – [“Code with Confidence using PHPStan”](https://github.com/pfwd/talk-static-analysis-phpstan) (Symfony UG Aveiro, PHPBenelux)
   - 2019 – [“Docker for WordPress Developers”](https://github.com/pfwd/talk-docker-for-wordpress-developers) (Cheltenham WordPress User Group)
   - 2018 – [“Software Complexities”](https://github.com/pfwd/talks/tree/master/software-complexities) (PHP South West)
   - 2018 – [“Using a Framework or Not”](https://github.com/pfwd/talks/tree/master/using-a-framework-or-not) (PHP South West, South Wales)
