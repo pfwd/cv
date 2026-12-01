@@ -12,12 +12,12 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 
 - **Languages:** PHP (5–8.4), JavaScript/TypeScript, SQL, Python
 - **AI:** Claude Code (custom skills, agent-based PR review, Jira & GitHub integration via MCP), Cursor, spec-driven development
-- **Frameworks:** Symfony (2–8), Laravel (5–12), React, Vue, Doctrine, Yii, Zend, Silex, Lumen, Concrete5, Magento, WordPress, Drupal
+- **Frameworks:** Symfony (2–8), Laravel (5–12), React, Vue, Angular, Doctrine, Yii, Zend, Silex, Lumen, Concrete5, Magento, WordPress, Drupal
 - **Architecture:** DDD, multi-tenant SaaS, OAuth2/JWT, PostgreSQL row-level security, Stripe Connect, legacy migrations (strangler pattern)
 - **API Development:** REST, GraphQL, SOAP, OpenAPI, API Platform, Swagger
 - **Databases & Queues:** MySQL, PostgreSQL, MongoDB, DynamoDB, CouchDB, SQLite, RabbitMQ, AWS SQS
 - **Testing & QA:** PHPUnit, Codeception, PHPStan, PHPCS, PHPMD, Rector, Cypress, Playwright, Jest, TDD/BDD
-- **Frontend & Mobile:** Inertia, React Native/Expo, Angular, jQuery, HTML5, Tailwind, Twig, Bootstrap, Bulma, Sass, Gulp
+- **Frontend & Mobile:** Inertia, React Native/Expo, jQuery, HTML5, Tailwind, Twig, Bootstrap, Bulma, Sass, Gulp
 - **DevOps & Tools:** Docker, FrankenPHP, AWS, Kubernetes, Jenkins, GitHub Actions, Travis, Netlify, Linux, Make, Nix
 - **Project/Team Tools:** Jira, Confluence, Miro, Figma, Mailgun, DataDog, Sentry
 - **Soft Skills:** Strong communicator, mentor, confident in complex migrations
