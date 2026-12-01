@@ -65,6 +65,18 @@ Full-stack web developer and educator with over two decades of hands-on experien
 
 ---
 
+## Personal Projects
+
+### **2026 – Peter Fisher Coaching: Multi-Tenant SaaS for Personal Trainers**
+- Replacing a live WordPress site (custom plugins built on a framework-free DDD domain layer) with four Symfony 8 apps: an API Platform API, an OAuth2/JWT auth server, a web app and a back office, with tenant isolation through Doctrine filters and Postgres row-level security.
+- Built AI-first with Claude Code: a detailed project brief, coding rules and a shared domain glossary, plus custom skills for structured design interviews before any code is written, fresh-eyes PR reviews against each issue's acceptance criteria, and security reviews that caught an access-control flaw before release.
+
+### **2025–2026 – My Heart: Cardiac Medication Tracker**
+- Expo / React Native / TypeScript app for iOS and Android with an on-device SQLite catalogue of about 100 cardiovascular medicines, Jest tests and GitHub Actions CI. A Symfony API and auth server are in progress.
+- Developed with Claude Code under shared rules across the platform's repos: a structured design interview before each feature, sprint planning on one cross-repo GitHub project board, and every PR merge kept for my review.
+
+---
+
 ## Earlier Experience (2007–2016)
 
 ### **2012–2016 – Senior PHP Developer @ Agrantec (Remote)**
