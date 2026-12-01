@@ -91,7 +91,7 @@ Full-stack web developer and educator with over two decades of hands-on experien
 
 ## Talks & Publications
 
-- **Courses:** [_Docker in Motion_](https://github.com/pfwd/manning-docker-in-motion) (Manning), [_Hands-On Microservices with Python_](https://github.com/PacktPublishing/Hands-on-Microservices-with-Python) (Packt), Laravel courses (Packt)
+- **Courses:** [_Docker in Motion_](https://www.manning.com/livevideo/docker-in-motion) (Manning), [_Hands-On Microservices with Python_](https://www.packtpub.com/en-gb/product/hands-on-microservices-with-python-9781789132045) (Packt), Laravel courses (Packt)
 - **Talks Given:**
   - 2023 – [“Make Your PHPUnit Tests Smarter”](https://github.com/pfwd/talk-make-your-phpunit-tests-smarter)
   - 2022 – [“Coding with Confidence using PHPCS”](https://github.com/pfwd/talk-code-with-confidence-using-phpcs) (PHP London, Frankfurt)
