@@ -2,21 +2,22 @@
 **Contract Full Stack PHP Developer | 20+ Years Experience | Symfony Specialist | AI-Assisted Development**
 
 **Available January 2027** · Outside IR35 · Gloucester (Remote)\
-[linkedin.com/in/peterrfisher](https://linkedin.com/in/peterrfisher) · [github.com/pfwd](https://github.com/pfwd) · [hello@websomatic.co.uk](mailto:hello@websomatic.co.uk)
+[linkedin.com/in/peterrfisher](https://linkedin.com/in/peterrfisher) · [github.com/pfwd](https://github.com/pfwd) · [hello@websomatic.co.uk](mailto:hello@websomatic.co.uk) · [pfwd.github.io/cv](https://pfwd.github.io/cv/)
 
-Full-stack web developer and educator with over two decades of hands-on experience delivering scalable, secure and maintainable web applications. I specialise in modernising legacy PHP systems and building clean, testable codebases using Symfony and Laravel. Recently I've helped a whole product team adopt AI-assisted workflows with Claude, and I build my own SaaS products AI-first, with custom Claude Code skills for design, code review and security. I’m also the creator of the [HowToCodeWell](https://youtube.com/howtocodewell) YouTube channel and podcast.
+Contract PHP developer with 20+ years' experience, specialising in modernising legacy systems and building clean, testable Symfony and Laravel codebases. Recently I've helped a product team adopt AI-assisted workflows with Claude, and I build my own SaaS products AI-first, with custom Claude Code skills for design, code review and security. I’m also the creator of the [HowToCodeWell](https://youtube.com/howtocodewell) YouTube channel and podcast.
 
 ---
 
 ## Core Skills
 
+- **Languages:** PHP (5–8.4), JavaScript/TypeScript, SQL, Python
 - **AI:** Claude Code (custom skills, agent-based PR review, Jira & GitHub integration via MCP), Cursor, spec-driven development
 - **Frameworks:** Symfony (2–8), Laravel, Yii, Zend, Silex, Lumen, Concrete5, Magento, WordPress, Drupal
 - **Architecture:** DDD, multi-tenant SaaS, OAuth2/JWT, Postgres row-level security, Stripe payments
 - **API Development:** REST, GraphQL, SOAP, OpenAPI, API Platform, Swagger
 - **Databases & Queues:** MySQL, PostgreSQL, MongoDB, DynamoDB, CouchDB, SQLite, RabbitMQ, AWS SQS
 - **Testing & QA:** PHPUnit, Codeception, PHPStan, PHPCS, PHPMD, Cypress, Playwright, Jest, TDD/BDD
-- **Frontend & Mobile:** JavaScript/TypeScript (React, React Native/Expo, Vue, Angular, jQuery), HTML5, Tailwind, Twig, Bootstrap, Sass, Gulp
+- **Frontend & Mobile:** React, React Native/Expo, Vue, Angular, jQuery, HTML5, Tailwind, Twig, Bootstrap, Sass, Gulp
 - **DevOps & Tools:** Docker, AWS, Kubernetes, Jenkins, GitHub Actions, Travis, Netlify, Linux
 - **Project/Team Tools:** Jira, Confluence, Miro, Figma, Mailgun, DataDog, Sentry
 - **Soft Skills:** Strong communicator, mentor, confident in complex migrations
@@ -91,7 +92,7 @@ Full-stack web developer and educator with over two decades of hands-on experien
 
 ## Talks & Publications
 
-- **Courses:** [_Docker in Motion_](https://www.manning.com/livevideo/docker-in-motion) (Manning), [_Hands-On Microservices with Python_](https://www.packtpub.com/en-gb/product/hands-on-microservices-with-python-9781789132045) (Packt), Laravel courses (Packt)
+- **Courses:** [_Docker in Motion_](https://www.manning.com/livevideo/docker-in-motion) (Manning), [_Hands-On Microservices with Python_](https://www.packtpub.com/en-gb/product/hands-on-microservices-with-python-9781789132045) (Packt)
 - **Talks Given:**
   - 2023 – [“Make Your PHPUnit Tests Smarter”](https://github.com/pfwd/talk-make-your-phpunit-tests-smarter)
   - 2022 – [“Coding with Confidence using PHPCS”](https://github.com/pfwd/talk-code-with-confidence-using-phpcs) (PHP London, Frankfurt)
