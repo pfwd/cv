@@ -16,7 +16,7 @@ build-pdf:
 		--pdf-engine=lualatex \
 		-M 'title-meta=Peter Fisher – CV' \
 		-M 'author-meta=Peter Fisher' \
-		-V 'mainfont=Latin Modern Roman' \
+		-V 'mainfont=Liberation Sans' \
 		-V 'mainfontfallback=Noto Color Emoji:mode=harf' \
 		-V geometry:margin=2cm \
 		-V colorlinks=true \
