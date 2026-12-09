@@ -10,7 +10,7 @@ Builds the CV and proves the output is right. Report problems; don't silently fi
 ## Step 1: Build
 
 ```bash
-nix-shell --run 'make build' 2>&1 | grep -vE '^(copying|building|created|structuredAttrs|texlive)'
+./run.sh make build 2>&1 | grep -vE '^(copying|building|created|structuredAttrs|texlive)'
 ```
 
 `make build` copies `index.md` to `README.md`, empties `output/`, then builds all four formats.
@@ -20,7 +20,7 @@ nix-shell --run 'make build' 2>&1 | grep -vE '^(copying|building|created|structu
 
 ## Step 2: Check the files
 
-Run inside `nix-shell --run '…'`:
+Run each with `./run.sh` in front, e.g. `./run.sh pdfinfo output/peter_fisher_cv.pdf`:
 
 - `cmp index.md README.md`: they must be identical.
 - `ls -la output/`: all four `peter_fisher_cv.*` files exist and aren't empty.
@@ -46,7 +46,7 @@ done
 Render every page and view each image with the Read tool. Use the scratchpad directory if the session has one.
 
 ```bash
-nix-shell --run 'pdftoppm -r 70 -png output/peter_fisher_cv.pdf <scratchpad>/page'
+./run.sh pdftoppm -r 70 -png output/peter_fisher_cv.pdf <scratchpad>/page
 ```
 
 Check for:

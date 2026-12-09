@@ -47,7 +47,7 @@ Copy `index.md` to `output/tailored/<slug>.md` (create the folder). Only change 
 ## Step 4: Build and report
 
 ```bash
-nix-shell --run 'make build-pdf build-docx SRC=output/tailored/<slug>.md NAME=tailored/<slug>'
+./run.sh make build-pdf build-docx SRC=output/tailored/<slug>.md NAME=tailored/<slug>
 ```
 
 Check the page count, and render and look at page 1. Then report:

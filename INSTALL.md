@@ -1,4 +1,7 @@
 # Install
+Build with `./run.sh make build`. It uses the repo's `shell.nix` when Nix is installed,
+otherwise the tools installed below, and lists anything missing.
+
 The PDF is built with `lualatex` in **Liberation Sans** (metric-compatible with Arial).
 Missing glyphs (the emoji) fall back to the **Noto Color Emoji** font, so both fonts
 must be installed alongside pandoc and TeX.
@@ -11,6 +14,7 @@ sudo tlmgr update --self
 sudo tlmgr install lualatex-math
 brew install --cask font-noto-color-emoji
 brew install --cask font-liberation
+brew install poppler # pdfinfo, pdftoppm for checking the PDF
 ```
 
 ## Linux (NixOS)
@@ -26,5 +30,5 @@ liberation_ttf
 Or build without installing anything globally, using the repo's `shell.nix`:
 
 ```bash
-nix-shell --run 'make build'
+./run.sh make build
 ```
