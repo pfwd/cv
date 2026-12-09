@@ -12,10 +12,10 @@ Peter Fisher's CV, written in Markdown and built with pandoc into PDF, DOCX, TXT
 ## Building
 
 ```bash
-nix-shell --run 'make build'
+./run.sh make build
 ```
 
-`shell.nix` provides pandoc, TeX Live (LuaLaTeX), the Noto Color Emoji font, poppler-utils and curl. The PDF uses LuaLaTeX because XeLaTeX cannot render colour emoji. A clean build prints no `Missing character` warnings.
+`run.sh` runs the command inside `nix-shell` when Nix is installed, otherwise with natively installed tools (Homebrew on macOS, see `INSTALL.md`), and says what is missing. Prefix any build or check command with it, e.g. `./run.sh pdfinfo output/peter_fisher_cv.pdf`. `shell.nix` provides pandoc, TeX Live (LuaLaTeX), the Noto Color Emoji font, poppler-utils and curl. The PDF uses LuaLaTeX because XeLaTeX cannot render colour emoji. A clean build prints no `Missing character` warnings.
 
 Fonts: the PDF is set in **Liberation Sans** (metric-compatible with Arial), left-aligned rather than justified. The Makefile stops LaTeX splitting a role or project across pages and keeps role headings tight to their bullets; if a change pushes the PDF to 4 pages, trim content rather than loosening that rule. The DOCX uses `reference.docx`, pandoc's default Word template with its theme fonts changed to **Arial**.
 

@@ -1,5 +1,5 @@
 # Everything needed to build the CV and check the output:
-#   nix-shell --run 'make build'
+#   ./run.sh make build   (uses this file when Nix is installed)
 { pkgs ? import <nixpkgs> { } }:
 
 pkgs.mkShell {

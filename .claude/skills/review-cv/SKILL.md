@@ -10,7 +10,7 @@ A read-only review. Recommend; don't edit. Peter decides what to change.
 ## Step 1: Read
 
 - Read `CLAUDE.md` (house style and rules on claims) and all of `index.md`, with line numbers.
-- Build the PDF (`nix-shell --run 'make build'`), then render the pages and look at them, as in the `build-cv` skill. Some problems only show in the layout.
+- Build the PDF (`./run.sh make build`), then render the pages and look at them, as in the `build-cv` skill. Some problems only show in the layout.
 - Note recommendations Peter has already turned down (from the conversation or memory) so you don't repeat them.
 
 ## Step 2: Check
