@@ -14,7 +14,7 @@ sudo tlmgr update --self
 sudo tlmgr install lualatex-math
 brew install --cask font-noto-color-emoji
 brew install --cask font-liberation
-brew install poppler # pdfinfo, pdftoppm for checking the PDF
+brew install poppler # optional: pdfinfo, pdftoppm for checking the PDF
 ```
 
 ## Linux (NixOS)

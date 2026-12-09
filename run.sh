@@ -33,7 +33,7 @@ if command -v kpsewhich >/dev/null 2>&1 && [ -z "$(kpsewhich lualatex-math.sty)"
 fi
 if command -v luaotfload-tool >/dev/null 2>&1; then
   for font in 'Liberation Sans' 'Noto Color Emoji'; do
-    luaotfload-tool --find="$font" >/dev/null 2>&1 || missing+=("font: $font")
+    luaotfload-tool --find="$font" 2>&1 | grep -q "Cannot find" && missing+=("font: $font (brew install --cask font-liberation font-noto-color-emoji)")
   done
 fi
 
