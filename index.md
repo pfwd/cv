@@ -13,7 +13,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 - **Languages:** PHP (5–8.4), JavaScript/TypeScript, SQL, Python
 - **AI:** Claude Code (custom skills, agent-based PR review, Jira & GitHub integration via MCP), Cursor, spec-driven development
 - **Frameworks:** Symfony (2–8), Laravel (5–12), React, Vue, Angular, Doctrine, Yii, Zend, Silex, Lumen, Concrete5, Magento, WordPress, Drupal
-- **Architecture:** DDD, multi-tenant SaaS, OAuth2/JWT, PostgreSQL row-level security, Stripe Connect, legacy migrations (strangler pattern)
+- **Architecture:** DDD, event sourcing, multi-tenant SaaS, OAuth2/JWT, PostgreSQL row-level security, Stripe Connect, legacy migrations (strangler pattern)
 - **API Development:** REST, GraphQL, SOAP, OpenAPI, API Platform, Swagger
 - **Databases & Queues:** MySQL, PostgreSQL, MongoDB, DynamoDB, CouchDB, SQLite, RabbitMQ, AWS SQS
 - **Testing & QA:** PHPUnit, Codeception, PHPStan, PHPCS, PHPMD, Rector, Cypress, Playwright, Jest, TDD/BDD
@@ -27,7 +27,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 ## Selected Contract Experience
 
 ### **2026 – Full Stack AI Developer @ Flying Colours / Fade Systems**
-- Helped build a multi-tenant fintech application with Symfony, API Platform and React.
+- Helped build a multi-tenant fintech application using Domain-Driven Design with Symfony, API Platform and React.
 - Helped the team standardise on Claude with deep Jira and GitHub integration, building custom skills used by product owners, developers and QA, plus skills for handling support tickets.
 
 ### **2025 – Laravel Developer @ Kato**
@@ -37,7 +37,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 - Maintained and improved legacy Laravel 5 and React systems.
 
 ### **2024 – PHP Developer @ Extreme Reach**
-- Extended Symfony-based GraphQL API integrations for a media and advertising platform.
+- Extended Symfony-based GraphQL API integrations for a media and advertising platform, using event sourcing.
 
 ### **2023–2024 – PHP Developer @ Space48**
 - Reduced technical debt and added features to a legacy platform (Symfony, jQuery, Docker, Bulma).
@@ -118,7 +118,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 
 ## Personal & Other Skills
 
-- Karate blue belt, silver medallist in kata (regional)
+- Karate red belt, silver medallist in kata (regional)
 - Assistant karate instructor for white belts
 - Level 2 Gym Instructor
 - Board games, Warhammer, Magic: The Gathering
