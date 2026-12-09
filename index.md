@@ -11,8 +11,8 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 ## Core Skills
 
 - **Languages:** PHP (5–8.4), JavaScript/TypeScript, SQL, Python
-- **AI:** Claude Code (custom skills, agent-based PR review, Jira & GitHub integration via MCP), Cursor, spec-driven development
-- **Frameworks:** Symfony (2–8), Laravel (5–12), React, Vue, Angular, Doctrine, Yii, Zend, Silex, Lumen, Concrete5, Magento, WordPress, Drupal
+- **AI:** Claude Code (custom skills, agent-based PR review, Jira & GitHub integration via MCP), Cursor, agentic AI, spec-driven development, software factories
+- **Frameworks:** Symfony (2–8), Laravel (5–12), React, Next.js, Vue, Angular, Doctrine, Yii, Zend, Silex, Lumen, Concrete5, Magento, WordPress, Drupal
 - **Architecture:** DDD, event sourcing, multi-tenant SaaS, OAuth2/JWT, PostgreSQL row-level security, Stripe Connect, legacy migrations (strangler pattern)
 - **API Development:** REST, GraphQL, SOAP, OpenAPI, API Platform, Swagger
 - **Databases & Queues:** MySQL, PostgreSQL, MongoDB, DynamoDB, CouchDB, SQLite, RabbitMQ, AWS SQS
@@ -27,8 +27,8 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 ## Selected Contract Experience
 
 ### **2026 – Full Stack AI Developer @ Flying Colours / Fade Systems**
-- Helped build a multi-tenant fintech application using Domain-Driven Design with Symfony, API Platform and React.
-- Helped the team standardise on Claude with deep Jira and GitHub integration, building custom skills used by product owners, developers and QA, plus skills for handling support tickets.
+- Helped build a multi-tenant fintech application using Domain-Driven Design with Symfony, API Platform, React and Next.js.
+- Helped standardise the team on agentic AI with Claude, spec-driven development and software factories, building Jira and GitHub integrated skills for product owners, developers, QA and support.
 
 ### **2025 – Laravel Developer @ Kato**
 - Helped rebuild the SaaS subscription platform for Kato, the commercial property marketplace for leasing agents, using Laravel 12, Inertia and React with Stripe Connect multi-party accounts.
