@@ -13,7 +13,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 - **Languages:** PHP (5–8.4), JavaScript/TypeScript, SQL, Python
 - **AI:** Claude Code (custom skills, agent-based PR review, Jira & GitHub integration via MCP), Cursor, agentic AI, spec-driven development, software factories
 - **Frameworks:** Symfony (2–8), Laravel (5–12), React, Next.js, Vue, Angular, Doctrine, Yii, Zend, Silex, Lumen, Concrete5, Magento, WordPress, Drupal
-- **Architecture:** DDD, event sourcing, multi-tenant SaaS, OAuth2/JWT, PostgreSQL row-level security, Stripe Connect, legacy migrations (strangler pattern)
+- **Architecture:** DDD, CQRS, hexagonal architecture, Action-Domain-Responder (ADR), event sourcing, multi-tenant SaaS, OAuth2/JWT, PostgreSQL row-level security, Stripe Connect, legacy migrations (strangler pattern)
 - **API Development:** REST, GraphQL, SOAP, OpenAPI, API Platform, Swagger
 - **Databases & Queues:** MySQL, PostgreSQL, MongoDB, DynamoDB, CouchDB, SQLite, RabbitMQ, AWS SQS
 - **Testing & QA:** PHPUnit, Codeception, PHPStan, PHPCS, PHPMD, Rector, Cypress, Playwright, Jest, TDD/BDD
@@ -67,7 +67,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 ## Personal Projects
 
 ### **2026–Present – Peter Fisher Coaching: Multi-Tenant SaaS for Personal Trainers**
-- Replacing a live WordPress site with four Symfony 8 apps built around a DDD domain layer: an API Platform API, an OAuth2/JWT auth server, a web app and a back office. Client health data is isolated per tenant with Doctrine filters and PostgreSQL row-level security.
+- Replacing a live WordPress site with four Symfony 8 apps built with DDD, CQRS, hexagonal architecture and Action-Domain-Responder (ADR): an API Platform API, an OAuth2/JWT auth server, a web app and a back office. Client health data is isolated per tenant with Doctrine filters and PostgreSQL row-level security.
 - Built AI-first with Claude Code: a detailed project brief, coding rules and a shared domain glossary, plus custom skills for structured design interviews before any code is written, fresh-eyes PR reviews against each issue's acceptance criteria, and security reviews that caught an access-control flaw before release.
 
 ### **2025–Present – My Heart: Cardiac Medication Tracker**
