@@ -68,7 +68,7 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 
 ### **2026–Present – Peter Fisher Coaching: Multi-Tenant SaaS for Personal Trainers**
 - Replacing a live WordPress site with four Symfony 8 apps built with DDD, CQRS, hexagonal architecture and Action-Domain-Responder (ADR): an API Platform API, an OAuth2/JWT auth server, a web app and a back office. Client health data is isolated per tenant with Doctrine filters and PostgreSQL row-level security.
-- Built AI-first with Claude Code as a software factory: a detailed project brief, coding rules and a shared domain glossary, plus custom skills for "grill me" design interviews that produce architecture decision records before any code is written, automated quality gates (PHPStan, PHPCS, PHPUnit, Infection mutation testing, Playwright and dependency security audits), fresh-eyes PR reviews against each issue's acceptance criteria, and security reviews that caught an access-control flaw before release.
+- Built AI-first with Claude Code as a software factory: a project brief, coding rules and domain glossary, plus custom skills for "grill me" design interviews that produce architecture decision records, automated quality gates (PHPStan, PHPCS, PHPUnit, Infection mutation testing, Playwright and dependency security audits), and fresh-eyes PR and security reviews.
 
 ### **2025–Present – My Heart: Cardiac Medication Tracker**
 - Building an Expo/React Native/TypeScript app for iOS and Android with an on-device SQLite catalogue of about 100 cardiovascular medicines, Jest tests and GitHub Actions CI. A Symfony API and auth server are in progress.
