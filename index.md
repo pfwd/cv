@@ -119,6 +119,6 @@ Contract PHP developer with 20+ years' experience, specialising in modernising l
 ## Personal & Other Skills
 
 - Karate red belt, silver medallist in kata (regional)
-- Assistant karate instructor for white belts
+- Karate sensei for white belts
 - Level 2 Gym Instructor
 - Board games, Warhammer, Magic: The Gathering
